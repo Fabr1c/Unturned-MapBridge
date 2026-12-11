@@ -937,7 +937,7 @@ namespace SDG.Unturned
 
 		private static int GetAttachmentEventHookCount(GameObject prefab)
 		{
-			int key = prefab.GetInstanceID();
+			EntityId key = prefab.GetEntityId();
 
 			if (!cachedAttachmentEventHookCount.TryGetValue(key, out int hookCount))
 			{
@@ -957,7 +957,7 @@ namespace SDG.Unturned
 
 		private static ItemTool tool;
 		private static Dictionary<ItemAsset, Texture2D> iconCache = new Dictionary<ItemAsset, Texture2D>();
-		private static Dictionary<int, int> cachedAttachmentEventHookCount = new Dictionary<int, int>();
+		private static Dictionary<EntityId, int> cachedAttachmentEventHookCount = new Dictionary<EntityId, int>();
 		private static List<GunAttachmentEventHook> tempAttachmentEventHooks = new List<GunAttachmentEventHook>();
 	}
 }

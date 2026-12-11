@@ -37,18 +37,9 @@
 # Useful for testing community-submitted content without accidentally committing to source control.
 /Builds/Shared/Sandbox/*
 
-# Only include vanilla maps. Useful for testing community-submitted content without accidentally committing to source control.
+# Local map working copies and in-progress imports.
 /Builds/Shared/Maps/*
-!/Builds/Shared/Maps/Alpha Valley/
-!/Builds/Shared/Maps/Destruction/
-!/Builds/Shared/Maps/Germany/
-!/Builds/Shared/Maps/Monolith/
-!/Builds/Shared/Maps/Paintball_Arena_0/
-!/Builds/Shared/Maps/PEI/
-!/Builds/Shared/Maps/Russia/
-!/Builds/Shared/Maps/Tutorial/
-!/Builds/Shared/Maps/Washington/
-!/Builds/Shared/Maps/Yukon/
+/Builds/Shared/.map-bridge-stage-*/
 
 # Local user save data
 /Builds/Shared/Cloud

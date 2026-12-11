@@ -1745,7 +1745,7 @@ namespace SDG.Unturned
 			{
 				if (asset.eligibleForPooling)
 				{
-					int prefabKey = asset.barricade.GetInstanceID();
+					EntityId prefabKey = asset.barricade.GetEntityId();
 					Stack<GameObject> instances = pool.GetOrAddNew(prefabKey);
 					while (instances.Count > 0)
 					{
@@ -2840,7 +2840,7 @@ namespace SDG.Unturned
 				barricadeColliders = new List<Collider>();
 				version = SAVEDATA_VERSION;
 				instanceCount = 0;
-				pool = new Dictionary<int, Stack<GameObject>>();
+				pool = new Dictionary<EntityId, Stack<GameObject>>();
 
 				if (Provider.isServer)
 				{
@@ -3479,7 +3479,7 @@ namespace SDG.Unturned
 
 				instance.SetActive(false);
 				instanceTransform.parent = null;
-				int prefabKey = asset.barricade.GetInstanceID();
+				EntityId prefabKey = asset.barricade.GetEntityId();
 				Stack<GameObject> instances = pool.GetOrAddNew(prefabKey);
 				instances.Push(instance);
 			}
@@ -3492,7 +3492,7 @@ namespace SDG.Unturned
 		/// <summary>
 		/// Maps prefab unique id to inactive list.
 		/// </summary>
-		private Dictionary<int, Stack<GameObject>> pool;
+		private Dictionary<EntityId, Stack<GameObject>> pool;
 
 #if !DEDICATED_SERVER
 		internal static void HandleInstantiation(ref PlaceableInstantiationParameters instantiation)

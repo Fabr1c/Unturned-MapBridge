@@ -286,15 +286,15 @@ namespace SDG.Unturned
 							gib.GetComponent<Rigidbody>().interpolation = RigidbodyInterpolation.Interpolate;
 							gib.GetComponent<Rigidbody>().collisionDetectionMode = CollisionDetectionMode.Discrete;
 							gib.GetComponent<Rigidbody>().AddForce(ragdoll);
-							gib.GetComponent<Rigidbody>().drag = 1;
-							gib.GetComponent<Rigidbody>().angularDrag = 1;
+							gib.GetComponent<Rigidbody>().linearDamping = 1;
+							gib.GetComponent<Rigidbody>().angularDamping = 1;
 
 							//if(asset.isSpeedTree)
 							//{
 							//	Collider collider = gib.GetComponent<Collider>();
 							//	if(collider != null)
 							//	{
-							//		collider.sharedMaterial = Resources.Load<PhysicMaterial>("Physics/Tree");
+							//		collider.sharedMaterial = Resources.Load<PhysicsMaterial>("Physics/Tree");
 							//	}
 							//}
 
