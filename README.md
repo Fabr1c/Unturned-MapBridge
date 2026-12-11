@@ -13,8 +13,8 @@ Map Bridge 基于 [U3-SDK 3.26.3.16](https://github.com/SmartlyDressedGames/U3-S
        -MapName 'MapBridge-SourceMap'
    ```
 
-3. 在 Unity 打开 `Assets/GameStartup.unity` 并进入 Play Mode。在 SDK 的 **Editor** 菜单选择 `MapBridge-SourceMap`，编辑后使用地图编辑器的保存功能。也可以在 **Window > Unturned > Editor Settings** 设置 **Auto Load Level** 和 **Auto Load Mode > Editor**。
-4. 结束 Unity 的 Play Mode，然后在 Steam 原版 Unturned 中打开同名地图。两端访问同一份工作副本，每次只在一端打开地图，避免另一端把内存里的旧状态存回磁盘。
+3. 在 Unity 打开 `Assets/GameStartup.unity` 并进入 Play Mode。通过 **Workshop > Editor** 选择 `MapBridge-SourceMap`，编辑后按 Esc，在地图编辑器的暂停菜单保存。也可以在 **Window > Unturned > Editor Settings** 设置 **Auto Load Level** 和 **Auto Load Mode > Editor**。
+4. 结束 Unity 的 Play Mode，然后在 Steam 原版 Unturned 的 **Workshop > Editor** 打开同名地图。两端访问同一份工作副本，每次只在一端打开地图，避免另一端把内存里的旧状态存回磁盘。
 
 目录联接保留原始源地图。再次挂载同名工作副本会继续使用已保存的地图。制作供原版 Unturned 读取的新 AssetBundle 时，使用游戏的 Unity 2022.3.62f3 工具链。
 
